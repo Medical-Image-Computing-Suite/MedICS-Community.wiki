@@ -14,7 +14,7 @@ For the extension system itself (discovery, `extension.json`, packaging, publish
 | **Volume Viewer** | Visualization | 3D / 2D volume visualization with GPU-accelerated rendering and multi-planar reconstruction | [Volume Viewer](Extensions-Volume-Viewer) |
 | **Measurement** | Analysis | Draw ROIs on images and volumes and measure them: 53 measurement types, calibration-aware units, results export | [Measurement](Extensions-Measurement) |
 | **Image Labeler** | Medical Imaging | Annotate 2D images with multiple label types and annotation workflows | *(page pending)* |
-| **OCT Viewer** | Medical Imaging | OCT visualization and analysis | *(page pending)* |
+| **OCT Analyzer** | Medical Imaging | OCT visualization and analysis | *(page pending)* |
 | **Retinal Layer Segmentation** | Medical Imaging | Automated retinal layer segmentation with quantitative features | *(page pending)* |
 | **GraphicPy** | Visual Programming | Node-based visual programming for building and running computational graphs | *(page pending)* |
 | **Deep Learning Pipeline** | Deep Learning | Design, train, evaluate, test, and deploy deep learning models inside MedICS | *(page pending)* |
